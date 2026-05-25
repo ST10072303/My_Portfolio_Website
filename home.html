@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Portfolio</title>
+
+    <!-- External CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
@@ -11,10 +16,24 @@
     <!-- HEADER -->
     <header>
 
-        <nav>
+        <nav class="navbar">
 
-            <!-- Navigation Links -->
-            <div style="float: right;">
+            <!-- Logo -->
+            <div class="logo">
+
+                <img src="images/logo.PNG" alt="Logo">
+
+            </div>
+
+            <!-- Hamburger Menu -->
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="hamburger">
+                &#9776;
+            </label>
+
+            <!-- Navigation -->
+            <div class="nav-links">
 
                 <a href="#home">Home</a>
                 <a href="#about">About Me</a>
@@ -22,185 +41,211 @@
 
             </div>
 
-            <!-- Logo -->
-            <div style="float: left;">
-
-                <img src="images/logo.PNG" alt="Logo" width="100">
-
-            </div>
-
         </nav>
 
     </header>
 
-    <br><br><br>
-
     <!-- HOME SECTION -->
-    <section id="home">
+    <section id="home" class="home-section">
 
         <!-- VIDEO -->
-        <div>
+        <div class="video-container">
 
-            <video width="80%" height="400" controls autoplay muted>
+            <video controls autoplay muted>
                 <source src="images/CodingVid.mp4" type="video/mp4">
             </video>
 
         </div>
 
-        <br><br>
-
         <!-- BIO SECTION -->
-        <div>
+        <div class="bio-container">
 
-            <div style="float: left; width: 60%;">
+            <!-- LEFT SIDE -->
+            <div class="bio-text">
 
                 <h1>Welcome to My Portfolio</h1>
 
                 <p>
                     Hello, my name is <b>Malesela Phineas Ngoasheng</b>.
-                    I am an IT graduate specializing <br>in Software Development.
-                    I enjoy creating websites, applications, and database<br> systems.
-                    This portfolio showcases my skills, projects, and contact information..
+                    I am an IT graduate specializing in Software Development.
+                    I enjoy creating websites, applications, and database systems.
+                    This portfolio showcases my skills, projects, and contact information.
                 </p>
 
             </div>
 
             <!-- RIGHT SIDE -->
-            <div style="float: right; width: 30%;">
+            <div class="bio-image">
 
-                <img
-                    src="images/self.jpg" alt="Profile Picture" width="200" height="200" style="border-radius: 50%;">
+                <img src="images/self.jpg" alt="Profile Picture">
+
             </div>
 
         </div>
 
     </section>
 
-    <br><br><br><br><br><br><br><br><br><br><br><br>
-
     <hr>
-    <!-- ABOUT SECTION -->
-    <section id="about">
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="about-section">
 
         <h1>About Me</h1>
 
         <p>
-        I am a recent graduate with a Diploma in Information Technology, specializing<br> in Software Development.
-        My academic background has equipped me with strong <br>programming skills in Java, Kotlin, php, and C#, as well as proficiency
-        in web <br>development technologies, including HTML, CSS, JavaScript, and Bootstrap. I have <br>a particular expertise in SQL
-        databases, excelling in designing, managing, and <br>optimizing database systems, and I am passionate about building
-        a career in SQL<br> database development and management.
+            I am a recent graduate with a Diploma in Information Technology,
+            specializing in Software Development.
+            My academic background has equipped me with strong programming
+            skills in Java, Kotlin, PHP, and C#, as well as proficiency in
+            web development technologies, including HTML, CSS, JavaScript,
+            and Bootstrap.
         </p>
 
-        <p>I also have a talent for website design and development, making web development<br> a 
-       secondary career option. I am curretly seeking internship opportunities<br> where I can apply my knowledge, contribute to real-world
-        projects,<br> and further develop my skills as a software developer.</p>
+        <p>
+            I have a particular expertise in SQL databases, excelling in
+            designing, managing, and optimizing database systems.
+            I am passionate about building a career in SQL database
+            development and management.
+        </p>
 
-    <br><br>
+        <p>
+            I also have a talent for website design and development,
+            making web development a secondary career option.
+            I am currently seeking internship opportunities where I can
+            apply my knowledge and contribute to real-world projects.
+        </p>
 
-    <div>     
-  <div>
-      <h1><b>My Skills</b></h1>
-    <div> 
-        <h3><b>Web Development</b></h3>
-      <img src="images/webskills.PNG" width="250" height="100"><br>
-      <p class="p2">Designing, building and maintaining websites and web applications,
-          ensuring they are functional, user-friendly, and visually appealing.</p>
-    </div><br>
+        <!-- MY SKILLS -->
+        <div class="skills-container">
 
-    <div>
-      <h3><b>SQL Database</b></h3>
-      <img src="images/sqklskill.PNG" width="230" height="100">
-      <p>Designing, managing, and optimizing SQL databases, including MySQL and SQL Server. Writing complex
-          queries, administering relational databases, and ensuring data integrity and security.</p>
-    </div><br>
+            <br><br>
+            <div class="skill-card">
 
-    <div>
-      <h3><b>Java Programming Language</b></h3>  
-    <img src="images/javaskill.PNG" width="180" height="80">      
-      <p>Writing clean, modular code using Java OOP principles such as inheritance,
-          polymorphism, and encapsulation to create efficient and maintainable solutions.</p>     
-    </div><br>
-    
-    <div> 
-      <h3><b>C# Programming Language</b></h3>
-      <img src="images/cskill.PNG" width="200" height="110">   
-      <p>C# within the .NET framework, to build efficient, scalable, and secure applications.
-          Working with OOP principles and event-driven programming.</p>
-    </div><br>
-    
-    <div> 
-      <h3><b>Android App Development</b></h3>
-      <img src="images/appskill.PNG" width="200" height="110">   
-      <p>Building mobile applications using Android Studio and the Kotlin programming language.
-      Working with APIs like Mapbox to integrate mapping and location-based services. Making use of realtime 
-      database for data and information storage</p>
-    </div>
+                <h3>Web Development</h3>
+
+                <img src="images/webskills.PNG" alt="Web Development">
+
+                <p>
+                    Designing, building and maintaining websites and
+                    web applications that are functional, user-friendly,
+                    and visually appealing.
+                </p>
+
+            </div>
+
+            <br><br>
+            <div class="skill-card">
+
+                <h3>SQL Database</h3>
+
+                <img src="images/sqklskill.PNG" alt="SQL Database">
+
+                <p>
+                    Designing, managing, and optimizing SQL databases,
+                    including MySQL and SQL Server.
+                </p>
+
+            </div>
+
+            <br><br>
+            <div class="skill-card">
+
+                <h3>Java Programming</h3>
+
+                <img src="images/javaskill.PNG" alt="Java">
+
+                <p>
+                    Writing clean and modular code using Java OOP principles
+                    such as inheritance, polymorphism, and encapsulation.
+                </p>
+
+            </div>
+
+            <br><br>
+            <div class="skill-card">
+
+                <h3>C# Programming</h3>
+
+                <img src="images/cskill.PNG" alt="C#">
+
+                <p>
+                    Building efficient and secure applications using
+                    C# and the .NET framework.
+                </p>
+
+            </div>
+
+            <br><br>
+            <div class="skill-card">
+
+                <h3>Android App Development</h3>
+
+                <img src="images/appskill.PNG" alt="Android Development">
+
+                <p>
+                    Building mobile applications using Android Studio,
+                    Kotlin, APIs, and realtime databases.
+                </p>
+
+            </div>
+
+        </div>
 
     </section>
 
-    <br><br><br>
     <hr>
+
     <!-- CONTACT SECTION -->
-    <section id="contact">
+    <section id="contact" class="contact-section">
 
         <h1>My Contact Info</h1>
 
         <p>
             Facebook:
-            <a href="https://www.facebook.com/phineas.theend">Facebook</a>
+            <a href="https://www.facebook.com/phineas.theend">
+                Facebook
+            </a>
         </p>
 
         <p>
             Instagram:
-            <a href="https://www.instagram.com//phineas_theend">Instagram</a>
+            <a href="https://www.instagram.com/phineas_theend">
+                Instagram
+            </a>
         </p>
 
         <p>
             LinkedIn:
-            <a href="https://www.linkedin.com/in/malesela-ngoasheng-483a4a24b">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/malesela-ngoasheng-483a4a24b">
+                LinkedIn
+            </a>
         </p>
 
-        <p>
-            Email:
-            mrphineas1104@email.com
-        </p>
+        <p>Email: mrphineas1104@email.com</p>
 
-        <p>
-            Contact Number:
-            +27 72 828 3368 / +27 67 170 3782
-        </p>
+        <p>Contact Number: +27 72 828 3368</p>
 
     </section>
 
-    <br><br><br>
     <hr>
+
     <!-- FOOTER -->
     <footer>
 
-        <!-- QUICK LINKS -->
-        <div style="float: left;">
-
-            <a href="#home">Home</a>
-            <a href="#about">About Me</a>
-            <a href="#contact">Contact Us</a>
-
-            <br><br>
-            Address:<br>
-            Stand No 1492 Ga-Thoka<br>
-            Mankweng<br>
-            0727
+            <p>
+                Address:<br>
+                Stand No 1492 Ga-Thoka<br>
+                Mankweng<br>
+                0727
+            </p>
 
         </div>
 
-        <!-- MAP -->
-        <div style="float: right;">
+        <!-- RIGHT -->
+        <div class="footer-map">
 
             <iframe
                 src="https://www.google.com/maps/embed?pb="
-                width="250"
-                height="150"
-                style="border:0;"
                 allowfullscreen=""
                 loading="lazy">
             </iframe>

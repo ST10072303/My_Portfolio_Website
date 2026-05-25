@@ -1,0 +1,277 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SMOOTH SCROLL */
+html{
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background-color: #111;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* NAVBAR */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+.logo img{
+    width: 90px;
+}
+
+/* NAV LINKS */
+.nav-links{
+    display: flex;
+    gap: 20px;
+}
+
+/* LINKS */
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover{
+    color: #00bcd4;
+}
+
+/* HAMBURGER */
+.hamburger{
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HIDE CHECKBOX */
+#menu-toggle{
+    display: none;
+}
+
+/* HOME SECTION */
+.home-section{
+    padding: 50px;
+}
+
+/* VIDEO */
+.video-container{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.video-container video{
+    width: 85%;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+/* BIO SECTION */
+.bio-container{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* BIO TEXT */
+.bio-text h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.bio-text p{
+    font-size: 18px;
+}
+
+/* IMAGE */
+.bio-image{
+    display: flex;
+    justify-content: center;
+}
+
+.bio-image img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ABOUT SECTION */
+.about-section{
+    padding: 60px 50px;
+    background-color: white;
+}
+
+.about-section h1{
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+/* CONTACT SECTION */
+.contact-section{
+    padding: 60px 50px;
+}
+
+.contact-section h1{
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+/* SOCIAL LINKS */
+.social-links{
+    margin-top: 20px;
+}
+
+.social-links a{
+    margin-right: 20px;
+    text-decoration: none;
+    color: #111;
+    transition: 0.3s;
+}
+
+.social-links a:hover{
+    color: #00bcd4;
+}
+
+/* FOOTER */
+footer{
+    background-color: #111;
+    color: white;
+    padding: 30px 50px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+/* FOOTER SOCIAL */
+.footer-social a{
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-social a:hover{
+    color: #00bcd4;
+}
+
+/* MAP */
+.footer-map{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-map iframe{
+    width: 300px;
+    height: 150px;
+    border: 0;
+    border-radius: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+/* TABLET */
+@media(max-width: 900px){
+
+    .bio-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    footer{
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-map{
+        justify-content: center;
+    }
+
+}
+
+/* MOBILE */
+@media(max-width: 768px){
+
+    /* SHOW HAMBURGER */
+    .hamburger{
+        display: block;
+    }
+
+    /* HIDE NAV LINKS */
+    .nav-links{
+        position: absolute;
+        top: 80px;
+        right: 0;
+
+        background-color: #111;
+
+        width: 100%;
+
+        flex-direction: column;
+        text-align: center;
+
+        display: none;
+
+        padding: 20px 0;
+    }
+
+    /* SHOW MENU WHEN CLICKED */
+    #menu-toggle:checked ~ .nav-links{
+        display: flex;
+    }
+
+    .nav-links a{
+        padding: 15px 0;
+    }
+
+    .home-section,
+    .about-section,
+    .contact-section{
+        padding: 30px 20px;
+    }
+
+    .bio-text h1{
+        font-size: 30px;
+    }
+
+    .bio-image img{
+        width: 180px;
+        height: 180px;
+    }
+
+    .video-container video{
+        width: 100%;
+    }
+
+    .footer-map iframe{
+        width: 100%;
+    }
+
+}
