@@ -131,6 +131,14 @@ header{
     font-size: 35px;
 }
 
+.skill-card img{
+    width: 200px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
 /* CONTACT SECTION */
 .contact-section{
     padding: 60px 50px;
@@ -264,6 +272,11 @@ footer{
     .bio-image img{
         width: 180px;
         height: 180px;
+    }
+
+    .skill-card img{
+        width: 120px;
+        height: 120px;
     }
 
     .video-container video{
